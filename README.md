@@ -1,6 +1,6 @@
 <!-- Profile README for github.com/S-mazo. -->
 <p align="center">
-  <a href="https://s-mazo.tech/"><img src="assets/banner-raven.svg" width="100%" alt="S-mazo | Samuel Mazo | Python, IA, automatización e infraestructura"></a>
+  <a href="https://s-mazo.tech/"><img src="assets/banner-avatar.svg" width="100%" alt="S-mazo | Samuel Mazo | Python, IA, automatización e infraestructura"></a>
 </p>
 
 <p align="center">
