@@ -25,7 +25,7 @@ Soy estudiante de Ingeniería Informática en Unilasallista, Colombia. Me gusta 
   <tr>
     <td width="50%" valign="top">
       <a href="https://s-mazo.tech/proyectos/lms-ia.html"><img src="https://raw.githubusercontent.com/S-mazo/Portafolio/main/img/projects/LMS-IA/lms-ia.jpg" alt="Mockup ilustrativo de la plataforma de aprendizaje con IA" width="100%"></a>
-      <h3><a href="https://s-mazo.tech/proyectos/lms-ia.html">LMS + IA ↗</a></h3>
+      <h3><a href="https://s-mazo.tech/proyectos/lms-ia.html">LMS + IA</a></h3>
       <p>Plataforma de aprendizaje a medida con cuatro módulos de inteligencia artificial.</p>
       <p><b>~190.000 usuarios · 2.100+ cursos</b></p>
       <p><sub>Python · Django · MySQL · Gemini · SSE</sub></p>
@@ -34,7 +34,7 @@ Soy estudiante de Ingeniería Informática en Unilasallista, Colombia. Me gusta 
     </td>
     <td width="50%" valign="top">
       <a href="https://s-mazo.tech/proyectos/servidor-proxmox.html"><img src="https://raw.githubusercontent.com/S-mazo/Portafolio/main/img/projects/PROXMOX/proxmox.jpg" alt="Mockup ilustrativo del servidor Proxmox y su infraestructura virtualizada" width="100%"></a>
-      <h3><a href="https://s-mazo.tech/proyectos/servidor-proxmox.html">Servidor Proxmox ↗</a></h3>
+      <h3><a href="https://s-mazo.tech/proyectos/servidor-proxmox.html">Servidor Proxmox</a></h3>
       <p>Infraestructura de virtualización universitaria construida sobre hardware recuperado.</p>
       <p><b>247 GB RAM · 8 TB ZFS</b></p>
       <p><sub>Proxmox VE · ZFS · Cloudflare Tunnel · Tailscale</sub></p>

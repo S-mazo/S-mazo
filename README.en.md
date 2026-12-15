@@ -25,7 +25,7 @@ I am a Computer Engineering student at Unilasallista, Colombia. I like building 
   <tr>
     <td width="50%" valign="top">
       <a href="https://s-mazo.tech/proyectos/lms-ia.html"><img src="https://raw.githubusercontent.com/S-mazo/Portafolio/main/img/projects/LMS-IA/lms-ia.jpg" alt="Illustrative mockup of the AI-powered learning platform" width="100%"></a>
-      <h3><a href="https://s-mazo.tech/proyectos/lms-ia.html">LMS + AI ↗</a></h3>
+      <h3><a href="https://s-mazo.tech/proyectos/lms-ia.html">LMS + AI</a></h3>
       <p>Custom learning platform with four artificial intelligence modules.</p>
       <p><b>~190,000 users · 2,100+ courses</b></p>
       <p><sub>Python · Django · MySQL · Gemini · SSE</sub></p>
@@ -34,7 +34,7 @@ I am a Computer Engineering student at Unilasallista, Colombia. I like building 
     </td>
     <td width="50%" valign="top">
       <a href="https://s-mazo.tech/proyectos/servidor-proxmox.html"><img src="https://raw.githubusercontent.com/S-mazo/Portafolio/main/img/projects/PROXMOX/proxmox.jpg" alt="Illustrative mockup of the Proxmox server and virtualized infrastructure" width="100%"></a>
-      <h3><a href="https://s-mazo.tech/proyectos/servidor-proxmox.html">Proxmox Server ↗</a></h3>
+      <h3><a href="https://s-mazo.tech/proyectos/servidor-proxmox.html">Proxmox Server</a></h3>
       <p>University virtualization infrastructure built on repurposed hardware.</p>
       <p><b>247 GB RAM · 8 TB ZFS</b></p>
       <p><sub>Proxmox VE · ZFS · Cloudflare Tunnel · Tailscale</sub></p>
