@@ -7,6 +7,7 @@
   <a href="https://s-mazo.tech/"><img src="https://img.shields.io/badge/PORTAFOLIO-s--mazo.tech-00c2ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0a1a" alt="Portafolio web"></a>
   <a href="https://www.linkedin.com/in/tfire/"><img src="https://img.shields.io/badge/LinkedIn-tfire-0077b5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a1a" alt="LinkedIn"></a>
   <a href="mailto:admin@s-mazo.tech"><img src="https://img.shields.io/badge/Contacto-email-bf5fff?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0a0a1a" alt="Correo de contacto"></a>
+  <a href="https://wa.me/who3913"><img src="https://img.shields.io/badge/WhatsApp-who3913-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0a0a1a" alt="WhatsApp: who3913"></a>
 </p>
 
 <p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
