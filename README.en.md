@@ -1,6 +1,6 @@
 <!-- English version of the S-mazo profile README. -->
 <p align="center">
-  <a href="https://s-mazo.tech/en/"><img src="assets/banner.svg" width="100%" alt="S-mazo | Samuel Mazo | Python, AI, automation and infrastructure"></a>
+  <a href="https://s-mazo.tech/en/"><img src="assets/banner-raven.svg" width="100%" alt="S-mazo | Samuel Mazo | Python, AI, automation and infrastructure"></a>
 </p>
 
 <p align="center">
